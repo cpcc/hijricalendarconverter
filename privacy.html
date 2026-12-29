@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy — Hijri Calendar Converter</title>
+<style>
+  :root { color-scheme: dark; }
+  body {
+    margin: 0; background: #000000; color: #E6E6EA;
+    font-family: -apple-system, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 48px 22px 80px; }
+  .mark { display: flex; align-items: center; gap: 0; margin-bottom: 20px; }
+  .navy {
+    width: 44px; height: 44px; border-radius: 22px; background: linear-gradient(#1E3F82, #122A5E);
+    display: grid; grid-template-columns: repeat(3, 1fr); place-items: center; padding: 7px; gap: 1px;
+  }
+  .navy span { width: 4px; height: 4px; border-radius: 2px; background: #F2ECF7; opacity: .8; }
+  .amber {
+    width: 44px; height: 44px; border-radius: 22px; margin-left: -10px;
+    background: linear-gradient(#F7B52C, #FFE07A);
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif; font-size: 34px; font-weight: 700;
+    color: #FFFFFF; margin: 0 0 6px; letter-spacing: -0.4px;
+  }
+  .tagline { color: #9A9AA2; font-style: italic; font-family: Georgia, serif; margin: 0 0 36px; }
+  h2 { font-family: Georgia, serif; font-size: 21px; color: #FFFFFF; margin: 32px 0 10px; }
+  p { font-size: 16px; margin: 0 0 14px; }
+  .callout {
+    background: #141416; border-radius: 16px; padding: 18px 20px; margin: 22px 0;
+    color: #FFD54A; font-size: 15px;
+  }
+  .muted { color: #9A9AA2; font-size: 13px; }
+  ul { padding-left: 20px; } li { margin-bottom: 8px; font-size: 16px; }
+  a { color: #FFD54A; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">
+    <div class="navy"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    <div class="amber"></div>
+  </div>
+  <h1>Hijri Calendar Converter — Privacy</h1>
+  <p class="tagline">Two calendars, one date</p>
+
+  <div class="callout">
+    Hijri Calendar Converter does not collect, store, transmit, or share any personal data. It works entirely offline on your device.
+  </div>
+
+  <h2>No account, no tracking</h2>
+  <p>
+    The app has no sign-in, no account, and no advertising or analytics SDKs. It makes no network
+    connections: every calendar conversion, month grid, and observance date is computed on your
+    device using bundled calendar tables and arithmetic.
+  </p>
+
+  <h2>Data the app keeps</h2>
+  <ul>
+    <li>Your chosen calendar convention (Umm al-Qura or tabular) is stored locally on the device so the app remembers it between launches.</li>
+    <li>No dates you look up are stored or transmitted anywhere.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The app requests no permissions. It does not access your location, camera, photos, contacts, or files.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy? Write to the support address listed on the App Store page for Hijri Calendar Converter.</p>
+
+  <p class="muted">© 2026 Kuij Chen</p>
+</main>
+</body>
+</html>
